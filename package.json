@@ -1,0 +1,33 @@
+{
+  "name": "crowdfund",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "next build",
+    "start": "NODE_ENV=production node server.js"
+  },
+  "author": "Prasad roy",
+  "license": "ISC",
+  "dependencies": {
+    "@truffle/hdwallet-provider": "^1.0.29",
+    "@zeit/next-css": "^1.0.1",
+    "babel-runtime": "^6.26.0",
+    "fs-extra": "^8.1.0",
+    "ganache-cli": "^6.7.0",
+    "mocha": "^11.7.1",
+    "next": "8.1.0",
+    "next-routes": "1.4.2",
+    "react": "16.14.0",
+    "react-dom": "16.14.0",
+    "semantic-ui-css": "^2.4.1",
+    "semantic-ui-react": "^0.88.2",
+    "solc": "^0.8.30",
+    "truffle-hdwallet-provider": "^1.0.6",
+    "web3": "^1.8.2"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
